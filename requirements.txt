@@ -1,0 +1,9 @@
+next
+react
+react-dom
+tailwindcss
+postcss
+autoprefixer
+apexcharts
+react-apexcharts
+@heroicons/react
