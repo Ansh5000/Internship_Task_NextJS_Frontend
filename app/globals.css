@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.apexcharts-grid-borders line,
+.apexcharts-grid-borders rect {
+  stroke: transparent !important;
+  fill: transparent !important;
+}
